@@ -89,3 +89,26 @@ La ultima inspecție locală, 12 pagini au fost parcurse la 390 și 1440 px. Au 
 Pe domeniul public au fost parcurse aceleași 12 pagini la lățimile de 390 și 1440 px. [Capturi publice pe telefon](inspectie-public-390.jpg) · [Capturi publice pe desktop](inspectie-public-1440.jpg)
 
 La citirea sitemapului, Search Console a identificat două adrese aflate în afara elementului XML principal. Corecția le include în același `urlset` cu celelalte zece. Auditul static și cel de producție folosesc acum un parser XML înainte de comparația cu lista de pagini canonice.
+
+## Producție și indexare · 5 decembrie 2026
+
+GitHub Pages a publicat versiunea `2776d38`. Auditul pe domeniu a trecut, iar cele 29 de fișiere publice, inclusiv cele 12 pagini HTML, au fost identice cu fișierele din commit. [Publicarea și verificarea pe domeniu](https://github.com/florincaciur/NICO/actions/runs/47434313995)
+
+Google Search Console a procesat sitemapul corectat cu starea **Success** și **12 pagini descoperite**. Tabelul consemnează rezultatul inspecției individuale a fiecărei adrese și confirmarea primită pentru fiecare cerere. [Raportul sitemapurilor](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Apsihoterapeutnicoletaamihaesi.ro)
+
+| Pagină | Rezultatul inspecției URL | Acțiune |
+|---|---|---|
+| Acasă | Indexată | Confirmată individual |
+| Despre mine | Indexată | Confirmată individual |
+| Servicii | Indexată | Confirmată individual |
+| Tarife | Indexată | Confirmată individual |
+| Articole | Indexată | Confirmată individual |
+| Referințe profesionale | Indexată | Confirmată individual |
+| Contact | Descoperită, în așteptarea indexării | Cerere de indexare acceptată |
+| Psihoterapie CBT în Suceava | URL necunoscut la momentul inspecției | Cerere de indexare acceptată |
+| Psihoterapie individuală online | URL necunoscut la momentul inspecției | Cerere de indexare acceptată |
+| Psihoterapie pentru adolescenți în Suceava | URL necunoscut la momentul inspecției | Cerere de indexare acceptată |
+| Confidențialitate | URL necunoscut la momentul inspecției | Cerere de indexare acceptată |
+| Termeni și condiții | Exclusă la accesarea anterioară din cauza directivei `noindex` | Directiva publică a fost corectată, cerere de indexare acceptată |
+
+Cabinetul a răspuns tuturor întrebărilor factuale din plan. Următoarea actualizare a statutului celor șase cereri depinde de procesarea Google.
