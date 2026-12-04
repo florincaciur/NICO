@@ -1,5 +1,5 @@
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
-const deploymentMarker = '"dateModified": "2026-08-10"';
+const deploymentMarker = '"dateModified": "2026-12-04"';
 const indexablePaths = [
   "/",
   "/despre.html",
@@ -8,6 +8,9 @@ const indexablePaths = [
   "/articole.html",
   "/contact.html",
   "/referinte.html",
+  "/psihoterapie-cbt-suceava.html",
+  "/psihoterapie-online.html",
+  "/psihoterapie-adolescenti-suceava.html",
 ];
 const noindexPaths = ["/confidentialitate.html", "/termeni.html"];
 const requiredAiAgents = [

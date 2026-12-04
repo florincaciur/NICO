@@ -1,6 +1,3 @@
-const phoneInternational = "40726297306";
-const phoneDisplay = "0726 297 306";
-
 const header = document.querySelector(".site-header");
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".main-nav");
@@ -93,7 +90,7 @@ if (journey) {
   const progress = journey.querySelector(".journey-progress");
   const services = [
     {
-      title: "Psihoterapie individuală CBT & DBT",
+      title: "Psihoterapie individuală CBT",
       description: "Intervenție adaptată pentru copii, adolescenți și adulți, cu obiective stabilite împreună după evaluare."
     },
     {
@@ -110,7 +107,7 @@ if (journey) {
     },
     {
       title: "Reintegrare socială",
-      description: "Intervenție psihologică în colaborare cu Serviciul de Probațiune, adaptată cerințelor planului solicitat."
+      description: "Verifică înainte cu instituția și cu psihologul ce intervenție este necesară."
     }
   ];
   let activeIndex = 0;
@@ -199,31 +196,6 @@ document.querySelectorAll(".faq-question").forEach((question) => {
     question.setAttribute("aria-expanded", String(!isExpanded));
     if (answer) answer.hidden = isExpanded;
   });
-});
-
-const whatsappForm = document.querySelector("[data-whatsapp-form]");
-
-whatsappForm?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const data = new FormData(whatsappForm);
-  const status = whatsappForm.querySelector(".form-status");
-  const consent = whatsappForm.querySelector("[name='consent']");
-
-  if (!consent?.checked) {
-    status.textContent = "Te rugăm să confirmi acordul înainte de a continua.";
-    return;
-  }
-
-  const message = [
-    "Bună ziua, doamna Nicoleta Amihăesi!",
-    `Mă numesc ${data.get("name") || ""}.`,
-    `Doresc informații despre: ${data.get("service") || "o programare"}.`,
-    data.get("message") ? `Mesaj: ${data.get("message")}` : "",
-    data.get("phone") ? `Telefon pentru răspuns: ${data.get("phone")}` : ""
-  ].filter(Boolean).join("\n");
-
-  status.textContent = `Se deschide WhatsApp către ${phoneDisplay}.`;
-  window.location.href = `https://wa.me/${phoneInternational}?text=${encodeURIComponent(message)}`;
 });
 
 const mapPreview = document.querySelector("[data-map-preview]");
