@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://psihoterapeutnicoletaamihaesi.ro/contact.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="image_src" href="https://psihoterapeutnicoletaamihaesi.ro/assets/nicoleta-amihaesi-facebook-preview-1200x630-v2.jpg">
-  <link rel="stylesheet" href="css/style.css?v=20261204c">
+  <link rel="stylesheet" href="css/style.css?v=20261204e">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ro_RO">
   <meta property="og:title" content="Programare psihoterapie în Suceava sau online | Nicoleta Amihăesi">
@@ -41,6 +41,7 @@
           "@type": "LocalBusiness",
           "@id": "https://psihoterapeutnicoletaamihaesi.ro/#cabinet",
           "name": "Amihăesi Nicoleta, Cabinet individual de psihologie",
+          "taxID": "54006851",
           "url": "https://psihoterapeutnicoletaamihaesi.ro/",
           "telephone": "+40726297306",
           "email": "nicoletaamihaesi@yahoo.com",
@@ -78,7 +79,7 @@
   }
   </script>
   <meta name="referrer" content="no-referrer">
-  <script src="js/programare.js?v=20261204" defer></script>
+  <script src="js/programare.js?v=20261204e" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#continut">Sari la conținut</a>
@@ -90,42 +91,47 @@
     </div>
   </header>
   <main id="continut">
-    <section class="page-hero request-hero"><div class="container reveal"><p class="breadcrumb"><a href="/">Acasă</a> / Contact</p><p class="eyebrow">Contact</p><h1>Programare la psihoterapie</h1><p class="lead">Alege cum vrei să te întâlnești cu Nicoleta Amihăesi și trimite cererea prin WhatsApp sau e-mail.</p></div></section>
+    <section class="page-hero request-hero"><div class="container reveal"><p class="breadcrumb"><a href="/">Acasă</a> / Contact</p><h1>Programare la psihoterapie</h1><p class="lead">Alege cum vrei să te întâlnești cu Nicoleta Amihăesi și trimite cererea prin WhatsApp sau e-mail.</p></div></section>
     <section class="section">
       <div class="container contact-grid">
         <div class="request-panel" id="programare">
           <p class="eyebrow">Psihoterapie individuală CBT</p>
           <h2>Propune o oră</h2><p>Ora este rezervată doar după confirmarea Nicoletei.</p>
-          <p>50 de minute · 250 lei orientativ. Nicoleta Amihăesi este practicant în supervizare în psihoterapie cognitivă și comportamentală.</p>
-          <noscript><p>Pentru a propune o oră fără JavaScript, sună sau scrie direct cabinetului.</p></noscript>
+          <p>50 de minute · tarif de bază 250 lei. Nicoleta Amihăesi este practicant în supervizare în psihoterapie cognitivă și comportamentală.</p>
+          <noscript><p>Pentru a propune o oră, sună sau scrie direct cabinetului.</p></noscript>
           <form id="cerere" hidden>
             <div class="whatsapp-form">
               <div class="field"><label for="format">Unde preferi ședința?</label><select id="format" required><option value="">Alege formatul</option><option value="online">Online</option><option value="la cabinet în Suceava">La cabinet în Suceava</option></select></div>
               <div class="form-row">
-                <div class="field"><label for="zi">Data preferată</label><input id="zi" type="date" required aria-describedby="interval"></div>
-                <div class="field"><label for="ora">Ora României</label><select id="ora" required aria-describedby="interval"><option value="">Alege ora</option></select></div>
+                <div class="field"><label for="zi">Data preferată</label><input id="zi" type="date" required aria-describedby="interval zi-error"><span id="zi-error" class="field-error" aria-live="polite"></span></div>
+                <div class="field"><label for="ora">Ora României</label><select id="ora" required aria-describedby="interval ora-error"><option value="">Alege ora</option></select><span id="ora-error" class="field-error" aria-live="polite"></span></div>
               </div>
               <p id="interval">Luni–vineri. Orele sunt propuneri. Disponibilitatea, inclusiv în zilele de sărbătoare, se verifică la cabinet.</p>
               <button type="submit" class="button button-primary">Verifică mesajul</button>
               <div id="continua" hidden>
                 <p id="preview" tabindex="-1"></p>
-                <p>La deschiderea WhatsApp sau a aplicației de e-mail, textul de mai sus este transmis aplicației alese. Apasă „Trimite” acolo. Evită detaliile medicale. <a href="confidentialitate.html">Cum sunt folosite datele?</a></p>
-                <div class="button-row"><button type="button" class="button button-primary" value="wa">Deschide WhatsApp</button><button type="button" class="button button-outline" value="email">Deschide e-mailul</button></div>
+                <p>Deschide WhatsApp sau e-mailul și apasă „Trimite” în aplicație. Evită detaliile medicale.</p>
+                <details>
+                  <summary>Cum sunt folosite datele mele?</summary>
+                  <p>Mesajul se pregătește în browser. Când deschizi aplicația, aceasta primește textul prin link. Cabinetul îl primește după ce îl trimiți. Dacă alegi să copiezi mesajul, textul ajunge în clipboardul dispozitivului.</p>
+                </details>
+                <p><a href="confidentialitate.html">Politica de confidențialitate</a></p>
+                <div class="button-row"><button type="button" class="button button-primary" value="wa">Deschide WhatsApp</button><button type="button" class="button button-outline" value="email">Deschide e-mailul</button><button type="button" class="button button-outline" value="copy">Copiază mesajul</button></div>
               </div>
             </div>
             <p role="status" aria-live="polite"></p>
           </form>
-          <p>Pentru o altă oră, pentru un minor sau pentru reprogramare, poți suna direct la <a href="tel:+40726297306">0726 297 306</a>. Dacă există pericol imediat, sună la <strong>112</strong>.</p>
+          <p>Pentru o altă oră sau pentru un minor, sună la <a href="tel:+40726297306">0726 297 306</a>. Pentru a anula sau reprograma o ședință rezervată, contactează psihoterapeutul cu minimum 24 de ore înainte de ședință. Dacă există pericol imediat, sună la <strong>112</strong>.</p>
         </div>
 
         <div class="contact-card">
-          <p class="eyebrow">Date de contact</p>
-          <h2 style="font-size:45px">Nicoleta Amihăesi</h2>
-          <p>Psiholog · Profesor psihopedagogie specială</p>
+          <h2>Date de contact</h2>
+          <p><strong>Nicoleta Amihăesi</strong></p>
+          <p>Psiholog · Profesor de psihopedagogie specială</p>
           <ul class="contact-list">
             <li><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><span><strong>Telefon</strong><br><a href="tel:+40726297306">0726 297 306</a></span></li>
             <li><svg aria-hidden="true"><use href="assets/icons.svg?v=20260801-contact-social#email"/></svg><span><strong>E-mail</strong><br><a href="mailto:nicoletaamihaesi@yahoo.com">nicoletaamihaesi@yahoo.com</a></span></li>
-            <li><svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><span><strong>Cabinet și formatul ședințelor</strong><br>Strada Victor Babeș, Suceava<br><small>Ședințele sunt disponibile online și fizic în Suceava.</small></span></li>
+            <li><svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><span><strong>Cabinet și formatul ședințelor</strong><br>Strada Victor Babeș, Suceava<br>CUI 54006851<br><small>Ședințele sunt disponibile online și fizic în Suceava.</small></span></li>
             <li><svg aria-hidden="true"><use href="assets/icons.svg#clock"/></svg><span><strong>Program</strong><br>De luni până vineri<br>între orele 08:00 și 20:00</span></li>
           </ul>
           <div class="button-row"><a class="button button-primary" href="https://wa.me/40726297306?text=Bun%C4%83%20ziua%2C%20doamna%20Nicoleta%20Amih%C4%83esi!%20Doresc%20o%20programare." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>WhatsApp</a><a class="button button-outline" href="sms:+40726297306?body=Bun%C4%83%20ziua!%20Doresc%20o%20programare.">SMS</a><a class="button button-outline button-icon" href="https://web.facebook.com/nicoleta.caciur" target="_blank" rel="me noopener noreferrer" aria-label="Deschide profilul Facebook Nicoleta Amihăesi"><svg aria-hidden="true"><use href="assets/icons.svg?v=20260801-contact-social#facebook"/></svg></a></div>
@@ -135,7 +141,7 @@
     </section>
     <section class="section section-blue" aria-labelledby="location-title">
       <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">Locație</p><h2 id="location-title">Cabinet în municipiul Suceava.</h2><p>Previzualizarea rapidă nu descarcă date de la Google până când alegi să deschizi harta interactivă.</p></div>
+        <div class="section-heading reveal"><p class="eyebrow">Locație</p><h2 id="location-title">Cabinet în municipiul Suceava.</h2><p>Harta Google se încarcă atunci când apeși „Vezi harta interactivă”.</p></div>
         <div class="location-layout">
           <div class="map-preview reveal" data-map-preview data-map-src="https://www.google.com/maps?q=47.680067%2C26.299387&amp;z=17&amp;output=embed">
             <svg class="map-preview-art" viewBox="0 0 760 430" role="img" aria-label="Previzualizare stilizată a locației cabinetului de pe Strada Victor Babeș din Suceava, la coordonatele 47.680067, 26.299387">
@@ -161,7 +167,7 @@
     <section class="section section-pink"><div class="container prose reveal"><p class="eyebrow">Important</p><h2>Într-o situație de urgență</h2><p>Acest site și numărul de programări nu sunt servicii de urgență. Dacă există un pericol imediat, risc de auto-vătămare sau o urgență medicală, sună la <strong>112</strong> sau mergi la cel mai apropiat serviciu de urgență.</p></div></section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="22" fill="#e2f5ff"/><path d="M18 46V18h6l16 18V18h6v28h-5.7L24 27.5V46z" fill="#203248"/></svg><span class="brand-copy"><strong>Nicoleta Amihăesi</strong><small>Psiholog</small></span></a><p class="footer-intro">Sprijin psihologic pentru copii, adolescenți și adulți, online și fizic în Suceava.</p></div><div><h3>Navigație</h3><div class="footer-links"><a href="despre.html">Despre mine</a><a href="servicii.html">Servicii</a><a href="tarife.html">Tarife</a><a href="articole.html">Articole</a><a href="contact.html">Contact</a></div></div><div><h3>Informații</h3><div class="footer-links"><a href="referinte.html">Referințe profesionale</a><a href="confidentialitate.html">Confidențialitate</a><a href="termeni.html">Termeni și condiții</a></div></div></div><div class="container footer-bottom"><span>© <span data-year>2026</span> Nicoleta Amihăesi.</span><span>Site informativ · Nu oferă servicii de urgență.</span></div></footer>
-  <script src="js/app.js?v=20261204c" defer></script>
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="22" fill="#e2f5ff"/><path d="M18 46V18h6l16 18V18h6v28h-5.7L24 27.5V46z" fill="#203248"/></svg><span class="brand-copy"><strong>Nicoleta Amihăesi</strong><small>Psiholog</small></span></a><p class="footer-intro">Psihoterapie la cabinet în Suceava și online, pe bază de programare.</p></div><div><h3>Navigație</h3><div class="footer-links"><a href="despre.html">Despre mine</a><a href="servicii.html">Servicii</a><a href="tarife.html">Tarife</a><a href="articole.html">Articole</a><a href="contact.html">Contact</a></div></div><div><h3>Informații</h3><div class="footer-links"><a href="referinte.html">Referințe profesionale</a><a href="confidentialitate.html">Confidențialitate</a><a href="termeni.html">Termeni și condiții</a></div></div></div><div class="container footer-bottom"><span>© <span data-year>2026</span> Nicoleta Amihăesi.</span><span>Site informativ · Nu oferă servicii de urgență.</span></div></footer>
+  <script src="js/app.js?v=20261204e" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
-const deploymentMarker = "style.css?v=20261204c";
+const deploymentMarker = "style.css?v=20261204e";
 const indexablePaths = [
   "/",
   "/despre.html",
@@ -11,8 +11,9 @@ const indexablePaths = [
   "/psihoterapie-cbt-suceava.html",
   "/psihoterapie-online.html",
   "/psihoterapie-adolescenti-suceava.html",
+  "/confidentialitate.html",
+  "/termeni.html",
 ];
-const noindexPaths = ["/confidentialitate.html", "/termeni.html"];
 const requiredAiAgents = [
   "OAI-SearchBot",
   "ChatGPT-User",
@@ -105,7 +106,7 @@ for (const [source, target] of [
   }
 }
 
-for (const path of [...indexablePaths, ...noindexPaths]) {
+for (const path of indexablePaths) {
   const { response, body } = await getText(`${origin}${path}`);
   if (response.status !== 200) errors.push(`${path}: expected 200, got ${response.status}`);
   if (!response.headers.get("content-type")?.includes("text/html")) errors.push(`${path}: expected HTML content type`);
@@ -117,9 +118,9 @@ for (const path of [...indexablePaths, ...noindexPaths]) {
 
   const directives = robotsFrom(body);
   if (!directives.has("follow")) errors.push(`${path}: robots must allow follow`);
-  if (indexablePaths.includes(path) && !directives.has("index")) errors.push(`${path}: expected index directive`);
-  if (indexablePaths.includes(path) && directives.has("noindex")) errors.push(`${path}: unexpected noindex directive`);
-  if (noindexPaths.includes(path) && !directives.has("noindex")) errors.push(`${path}: expected noindex directive`);
+  if (!directives.has("index")) errors.push(`${path}: expected index directive`);
+  if (directives.has("noindex")) errors.push(`${path}: unexpected noindex directive`);
+  if (/\b(noindex|none|nofollow)\b/i.test(response.headers.get("x-robots-tag") ?? "")) errors.push(`${path}: restrictive HTTP robots header`);
 
   validateJsonLd(path, body, errors);
 }
@@ -160,4 +161,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Live audit passed: ${indexablePaths.length} indexable pages, ${noindexPaths.length} noindex utility pages, redirects, sitemap, AI crawlers and LLM files validated.`);
+console.log(`Live audit passed: ${indexablePaths.length} indexable pages, redirects, sitemap, AI crawlers and LLM files validated.`);

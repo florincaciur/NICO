@@ -4,7 +4,6 @@ import path from "node:path";
 const root = path.resolve("NICO");
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
 const htmlFiles = fs.readdirSync(root).filter((file) => file.endsWith(".html")).sort();
-const noindexFiles = new Set(["confidentialitate.html", "termeni.html"]);
 const errors = [];
 const pages = [];
 
@@ -15,17 +14,18 @@ for (const file of htmlFiles) {
   const h1Count = [...html.matchAll(/<h1(?:\s[^>]*)?>[\s\S]*?<\/h1>/gi)].length;
   const robots = html.match(/<meta[^>]+name=["']robots["'][^>]+content=["']([^"']+)["']/i)?.[1] ?? "";
   const robotDirectives = new Set(robots.toLowerCase().split(",").map((directive) => directive.trim()));
-  const shouldIndex = !noindexFiles.has(file);
 
   if (canonicals.length !== 1) errors.push(`${file}: expected one canonical, found ${canonicals.length}`);
   if (titles.length !== 1) errors.push(`${file}: expected one title, found ${titles.length}`);
   if (h1Count !== 1) errors.push(`${file}: expected one H1, found ${h1Count}`);
   if (!robotDirectives.has("follow")) errors.push(`${file}: robots must allow follow`);
-  if (shouldIndex && !robotDirectives.has("index")) errors.push(`${file}: robots must allow index`);
-  if (shouldIndex && robotDirectives.has("noindex")) errors.push(`${file}: indexable page cannot be noindex`);
-  if (!shouldIndex && !robotDirectives.has("noindex")) errors.push(`${file}: legal utility page must be noindex`);
-  if (!shouldIndex && robotDirectives.has("index")) errors.push(`${file}: legal utility page cannot request indexing`);
+  if (!robotDirectives.has("index")) errors.push(`${file}: robots must allow index`);
+  if (robotDirectives.has("noindex")) errors.push(`${file}: indexable page cannot be noindex`);
   if (/href=["']index\.html(?:[#"'])/i.test(html)) errors.push(`${file}: links to duplicate /index.html instead of /`);
+
+  if (robotDirectives.has("nofollow") || robotDirectives.has("none")) errors.push(`${file}: conflicting robots directives`);
+  if (!/<meta name="description" content="[^"]+"/i.test(html)) errors.push(`${file}: missing description`);
+  if (!html.includes('type="application/ld+json"')) errors.push(`${file}: missing structured data`);
 
   const expectedCanonical = file === "index.html" ? `${origin}/` : `${origin}/${file}`;
   if (canonicals[0] && canonicals[0] !== expectedCanonical) {
@@ -109,7 +109,7 @@ for (const file of htmlFiles) {
     }
   }
 
-  pages.push({ file, canonical: canonicals[0], title: titles[0], shouldIndex });
+  pages.push({ file, canonical: canonicals[0], title: titles[0] });
 }
 
 const canonicalUrls = pages.map((page) => page.canonical);
@@ -120,7 +120,7 @@ if (new Set(titles).size !== titles.length) errors.push("Duplicate page titles d
 const sitemap = fs.readFileSync(path.join(root, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 if (new Set(sitemapUrls).size !== sitemapUrls.length) errors.push("Duplicate URLs detected in sitemap.xml");
-const indexableCanonicals = pages.filter((page) => page.shouldIndex).map((page) => page.canonical);
+const indexableCanonicals = canonicalUrls;
 for (const canonical of indexableCanonicals) {
   if (!sitemapUrls.includes(canonical)) errors.push(`Canonical missing from sitemap.xml: ${canonical}`);
 }

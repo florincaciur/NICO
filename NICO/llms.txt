@@ -1,51 +1,14 @@
-# Nicoleta Amihăesi — Psiholog în Suceava
+# Nicoleta Amihăesi — cabinet de psihologie în Suceava
 
-> Website profesional oficial pentru Nicoleta Amihăesi. Conținut în limba română despre psihologie, evaluare și programări online sau fizic în Suceava.
+Nicoleta Amihăesi este practicant în supervizare în psihoterapie cognitivă și comportamentală (CBT), cod profesional 32392. Amihăesi Nicoleta, Cabinet individual de psihologie, cod 1SV17874, CUI 54006851.
 
-## Identitate
+Cabinetul se află pe Strada Victor Babeș, Suceava. Ședințele se desfășoară la cabinet sau online, cu programare. Telefon: 0726 297 306. E-mail: nicoletaamihaesi@yahoo.com.
 
-- Nume: Nicoleta Amihăesi (variantă fără diacritice: Nicoleta Amihaesi)
-- Roluri profesionale publice: psiholog, profesor de psihopedagogie specială
-- Localitate: Suceava, România
-- Nicoleta Amihăesi este practicant în supervizare în psihoterapie cognitivă și comportamentală (CBT).
-- Telefon pentru programări: +40 726 297 306
-- E-mail: nicoletaamihaesi@yahoo.com
-- Profil Facebook: https://web.facebook.com/nicoleta.caciur
-- Website canonic: https://psihoterapeutnicoletaamihaesi.ro/
-- Adresa cabinetului: Strada Victor Babeș, municipiul Suceava, județul Suceava
-- Coordonate cabinet: 47.680067, 26.299387
-- Program: de luni până vineri, între orele 08:00 și 20:00
-- Formatul ședințelor: online și fizic în Suceava, pe bază de programare
+Tariful de bază este de 250 lei și poate varia în funcție de solicitarea și nevoile fiecărui client. Ședința individuală CBT, consilierea psihologică și ședința de reintegrare socială durează câte 50 de minute. Pentru celelalte servicii, costul și durata întâlnirii se confirmă direct.
 
-## Servicii și teme de informare
+Psihoterapeutul confirmă individual preluarea solicitărilor pentru minori și formatul întâlnirii. O oră propusă devine rezervată după confirmarea directă. Pentru a anula sau reprograma o ședință rezervată, contactează psihoterapeutul cu minimum 24 de ore înainte de ședință.
 
-- Psihoterapie individuală CBT pentru copii, adolescenți și adulți
-
-Pentru temele următoare este necesară clarificarea competenței, formatului și disponibilității înainte de programare.
-
-- Psihoterapie de cuplu
-- Psihoterapie de familie
-- Temă educativă despre DBT adaptată adolescenților, cu abilități practice de reglare emoțională și implicarea familiei atunci când este potrivit
-- Evaluare psihologică pentru copii, adolescenți și adulți
-- Consiliere psihologică pentru pacienți cu boli fizice
-- Terapie ocupațională pentru adulți cu dizabilități intelectuale
-- Program de reintegrare socială în relație cu Serviciul de Probațiune
-
-## Tarife publice orientative
-
-- Psihoterapie individuală CBT, în format fizic sau online: 250 RON / 50 minute
-- Psihoterapie de cuplu: tarif confirmat la programare
-- Psihoterapie de familie: tarif confirmat la programare
-- Consiliere psihologică pentru pacienți cu boli fizice: 250 RON
-- Program de reintegrare socială: 250 RON
-
-Tarifele sunt orientative și pot varia. Confirmarea se face direct la programare.
-
-## Notă de siguranță
-
-Website-ul și numărul de programări nu sunt servicii de urgență. În caz de pericol imediat, tentativă, plan suicidar sau imposibilitatea de a păstra persoana în siguranță, trebuie apelat 112 ori cel mai apropiat serviciu de urgență.
-
-## Pagini principale
+## Pagini ale cabinetului
 
 - [Pagina principală](https://psihoterapeutnicoletaamihaesi.ro/)
 - [Despre Nicoleta Amihăesi](https://psihoterapeutnicoletaamihaesi.ro/despre.html)
@@ -54,22 +17,9 @@ Website-ul și numărul de programări nu sunt servicii de urgență. În caz de
 - [Articole](https://psihoterapeutnicoletaamihaesi.ro/articole.html)
 - [Contact și programare](https://psihoterapeutnicoletaamihaesi.ro/contact.html)
 - [Referințe profesionale](https://psihoterapeutnicoletaamihaesi.ro/referinte.html)
-- [Conținut extins pentru agenți AI](https://psihoterapeutnicoletaamihaesi.ro/llms-full.txt)
-
-## Surse profesionale externe
-
-- Bleu Medical: https://bleu-medical.ro/servicii/psihologie-suceava
-- Registrul unic al psihologilor: https://www.copsi.ro/index.php/registre
-- Colegiul Psihologilor din România: https://copsi.ro/images/1._Suceava_-_Anexa_1a.pdf
-- Radio TOP Suceava: https://www.radiotop.ro/subiect/nicoleta-amihaesi
-- NICE NG225, recomandări privind autovătămarea și DBT-A: https://www.nice.org.uk/guidance/ng225/chapter/Recommendations
-- PubMed, studiu clinic randomizat DBT pentru adolescenți: https://pubmed.ncbi.nlm.nih.gov/29926087/
-
-
-## Prima ședință
-
-Nicoleta Amihăesi este practicant în supervizare în psihoterapie cognitivă și comportamentală (CBT). RUP I, cod 32392. Cabinet individual 1SV17874. Sursa oficială https://www.copsi.ro/index.php/registre. DBT este o temă educativă. Pentru alte solicitări se verifică în prealabil competența necesară. Formularul https://psihoterapeutnicoletaamihaesi.ro/contact.html#programare pregătește o cerere pentru ședința individuală. Ora devine rezervată numai după confirmare directă.
-
 - [Psihoterapie CBT în Suceava](https://psihoterapeutnicoletaamihaesi.ro/psihoterapie-cbt-suceava.html)
 - [Psihoterapie individuală online](https://psihoterapeutnicoletaamihaesi.ro/psihoterapie-online.html)
 - [Psihoterapie pentru adolescenți în Suceava](https://psihoterapeutnicoletaamihaesi.ro/psihoterapie-adolescenti-suceava.html)
+- [Confidențialitate](https://psihoterapeutnicoletaamihaesi.ro/confidentialitate.html)
+- [Termeni și condiții](https://psihoterapeutnicoletaamihaesi.ro/termeni.html)
+- [Servicii și programări în detaliu](https://psihoterapeutnicoletaamihaesi.ro/llms-full.txt)

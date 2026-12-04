@@ -17,53 +17,113 @@
   for (let i = 8; i <= 19; ++i) {
     hour.add(new Option(String(i).padStart(2, "0") + ":00"));
   }
-  function reset() {
-    date.min = now().slice(0, 10);
-    status.textContent = "";
+  const preferred = new URLSearchParams(location.search).get("format");
+  if (!mode.value && (preferred === "online" || preferred === "cabinet")) {
+    mode.value = preferred === "online" ? "online" : "la cabinet în Suceava";
+  }
+
+  function clearDraft() {
     next.hidden = true;
     draft.textContent = "";
+    status.textContent = "";
   }
+
+  function clearErrors() {
+    for (const field of [date, hour]) {
+      field.removeAttribute("aria-invalid");
+      document.getElementById(field.id + "-error").textContent = "";
+    }
+  }
+
+  function showError(field, message) {
+    clearDraft();
+    field.setAttribute("aria-invalid", "true");
+    document.getElementById(field.id + "-error").textContent = message;
+    field.focus();
+  }
+
   function prepare() {
-    reset();
-    if (!form.reportValidity()) return;
-    if ([0, 6].includes(date.valueAsDate.getUTCDay())) {
-      status.textContent = "Alege o zi de luni până vineri.";
-      date.focus();
+    const current = now();
+    date.min = current.slice(0, 10);
+    clearErrors();
+    if (date.value && date.value < date.min) {
+      showError(date, "Data a trecut. Alege o zi viitoare, după ora României.");
       return;
     }
-    if (date.value + "T" + hour.value <= now()) {
-      status.textContent = "Ora a trecut. Alege o oră viitoare, după ora României.";
-      hour.focus();
+    if (!form.reportValidity()) {
+      clearDraft();
+      return;
+    }
+    if ([0, 6].includes(date.valueAsDate.getUTCDay())) {
+      showError(date, "Alege o zi de luni până vineri.");
+      return;
+    }
+    if (date.value + "T" + hour.value <= current) {
+      showError(hour, "Ora a trecut. Alege o oră viitoare, după ora României.");
       return;
     }
     const day = date.value.split("-").reverse().join(".");
     return "Bună ziua, aș dori o ședință individuală " + mode.value +
       " pe " + day + ", la " + hour.value + " (ora României). Este posibil? Dacă nu, ce altă oră îmi propuneți?";
   }
-  form.addEventListener("input", reset);
-  form.addEventListener("change", reset);
-  window.addEventListener("pageshow", reset);
+
+  function validateDraft() {
+    if (next.hidden) return;
+    const message = prepare();
+    if (!message) return;
+    if (message !== draft.textContent) {
+      clearDraft();
+      status.textContent = "Preferințele s-au schimbat. Verifică din nou mesajul.";
+      return;
+    }
+    return message;
+  }
+
+  function onEdit() {
+    clearErrors();
+    clearDraft();
+    date.min = now().slice(0, 10);
+  }
+  form.addEventListener("input", onEdit);
+  form.addEventListener("change", onEdit);
+  window.addEventListener("pageshow", () => {
+    date.min = now().slice(0, 10);
+    if (!next.hidden) validateDraft();
+  });
   form.addEventListener("submit", event => {
     event.preventDefault();
     const message = prepare();
     if (!message) return;
+    status.textContent = "";
     next.hidden = false;
     draft.textContent = message;
     draft.focus();
   });
+
+  next.querySelector('[value="copy"]').addEventListener("click", async () => {
+    const message = validateDraft();
+    if (!message) return;
+    try {
+      await navigator.clipboard.writeText(message);
+      if (draft.textContent === message) status.textContent = "Mesaj copiat.";
+    } catch {
+      if (draft.textContent !== message) return;
+      draft.focus();
+      window.getSelection().selectAllChildren(draft);
+      status.textContent = "Copiază textul selectat cu Ctrl+C, ⌘C sau opțiunea Copiază a dispozitivului.";
+    }
+  });
+
   next.addEventListener("click", event => {
     const channel = event.target.closest("button")?.value;
-    if (!channel) return;
-    const shown = draft.textContent;
-    const message = prepare();
-    if (!message || message !== shown) return;
-    next.hidden = false;
-    draft.textContent = message;
+    if (channel !== "wa" && channel !== "email") return;
+    const message = validateDraft();
+    if (!message) return;
     status.textContent = "Trimite mesajul din aplicația aleasă și așteaptă confirmarea. Dacă aplicația nu se deschide, poți copia mesajul sau suna la 0726 297 306.";
     const destination = channel === "wa" ? "https://wa.me/40726297306?text=" :
       "mailto:nicoletaamihaesi@yahoo.com?subject=Programare&body=";
     window.location.assign(destination + encodeURIComponent(message));
   });
-  reset();
+  date.min = now().slice(0, 10);
   form.hidden = false;
 })();
