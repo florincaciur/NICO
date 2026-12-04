@@ -1,5 +1,5 @@
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
-const deploymentMarker = "style.css?v=20261204b";
+const deploymentMarker = "style.css?v=20261204c";
 const indexablePaths = [
   "/",
   "/despre.html",

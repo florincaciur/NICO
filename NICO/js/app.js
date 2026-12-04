@@ -215,3 +215,5 @@ mapLoadButton?.addEventListener("click", () => {
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
+
+document.documentElement.classList.add("interactive");

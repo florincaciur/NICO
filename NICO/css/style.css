@@ -1618,3 +1618,16 @@ h3 {
 .contact-list { overflow-wrap:anywhere; }
 @media(max-width:850px) { .guide-layout { grid-template-columns:1fr; } }
 @media(max-width:600px) { .request-panel .form-row { grid-template-columns:1fr; } }
+
+/* Keep the complete site legible if scripts are blocked or fail to load. */
+html:not(.interactive) .reveal { opacity: 1; transform: none; }
+html:not(.interactive) .faq-answer[hidden] { display: block; }
+html:not(.interactive) .service-carousel-controls { display: none; }
+html:not(.interactive) .service-carousel-track { grid-auto-flow: row; grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); }
+@media (max-width: 1120px) and (scripting: none) {
+  html:not(.interactive) .site-header { position: relative; }
+  html:not(.interactive) .nav-wrap { display: grid; height: auto; padding-block: 12px; }
+  html:not(.interactive) .menu-toggle { display: none; }
+  html:not(.interactive) .main-nav { position: static; display: flex; flex-wrap: wrap; padding: 0; visibility: visible; transform: none; box-shadow: none; }
+  html:not(.interactive) .main-nav > a { margin: 0; padding: 6px; }
+}

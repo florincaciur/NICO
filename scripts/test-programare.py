@@ -65,7 +65,11 @@ with sync_playwright() as pw:
     page.locator("[value=email]").click()
     assert "online pe 08.12.2026" in unquote(page.evaluate("window.mail"))
     assert page.evaluate("window.mail").startswith("mailto:nicoletaamihaesi@yahoo.com?")
-    fallback=browser.new_page(java_script_enabled=False)
+    fallback=browser.new_page(java_script_enabled=False, viewport={"width":390,"height":850})
+    fallback.goto(base)
+    assert fallback.locator("#faq-2").is_visible()
+    assert fallback.locator(".nav-cta").is_visible()
+    assert fallback.locator(".reveal").last.evaluate("e=>getComputedStyle(e).opacity")=="1"
     fallback.goto(base+"contact.html")
     assert not fallback.locator("#cerere").is_visible()
     assert fallback.locator("#programare a[href^=tel]").is_visible()
