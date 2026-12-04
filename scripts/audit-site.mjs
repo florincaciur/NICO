@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { sitemapUrlsFrom } from "./sitemap-urls.mjs";
 
 const root = path.resolve("NICO");
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
@@ -118,7 +119,7 @@ const titles = pages.map((page) => page.title);
 if (new Set(titles).size !== titles.length) errors.push("Duplicate page titles detected");
 
 const sitemap = fs.readFileSync(path.join(root, "sitemap.xml"), "utf8");
-const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+const sitemapUrls = sitemapUrlsFrom(sitemap);
 if (new Set(sitemapUrls).size !== sitemapUrls.length) errors.push("Duplicate URLs detected in sitemap.xml");
 const indexableCanonicals = canonicalUrls;
 for (const canonical of indexableCanonicals) {

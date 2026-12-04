@@ -1,3 +1,5 @@
+import { sitemapUrlsFrom } from "./sitemap-urls.mjs";
+
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
 const deploymentMarker = "style.css?v=20261204e";
 const indexablePaths = [
@@ -82,7 +84,10 @@ function validateJsonLd(path, html, errors) {
 async function waitForDeployment() {
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
     const { response, body } = await getText(`${origin}/contact.html`);
-    if (response.status === 200 && body.includes(deploymentMarker)) return;
+    if (response.status === 200 && body.includes(deploymentMarker)) {
+      const sitemap = await getText(`${origin}/sitemap.xml`);
+      if (sitemap.response.ok && sitemap.body.trimEnd().endsWith("</urlset>")) return;
+    }
     if (attempt < attempts) {
       console.log(`Deployment marker not visible yet (${attempt}/${attempts}); retrying.`);
       await delay(retryDelayMs);
@@ -140,7 +145,7 @@ for (const agent of requiredAiAgents) {
 
 const sitemap = await getText(`${origin}/sitemap.xml`);
 if (sitemap.response.status !== 200) errors.push(`sitemap.xml: expected 200, got ${sitemap.response.status}`);
-const sitemapUrls = [...sitemap.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+const sitemapUrls = sitemapUrlsFrom(sitemap.body);
 const expectedSitemapUrls = indexablePaths.map((path) => (path === "/" ? `${origin}/` : `${origin}${path}`));
 for (const url of expectedSitemapUrls) {
   if (!sitemapUrls.includes(url)) errors.push(`sitemap.xml: missing ${url}`);

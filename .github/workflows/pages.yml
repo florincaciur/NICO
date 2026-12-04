@@ -7,6 +7,7 @@ on:
     paths:
       - "NICO/**"
       - "scripts/audit-site.mjs"
+      - "scripts/sitemap-urls.mjs"
       - "scripts/audit-live-site.mjs"
       - ".github/workflows/pages.yml"
   workflow_dispatch:

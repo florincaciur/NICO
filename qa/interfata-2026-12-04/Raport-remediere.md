@@ -86,3 +86,6 @@ Auditul static, testele de browser pe 84 de combinații și verificarea diferen�
 ## Verificarea vizuală și publicarea
 
 La ultima inspecție locală, 12 pagini au fost parcurse la 390 și 1440 px. Au fost controlate 194 de secțiuni, articole și subsoluri cumulate pe cele două dimensiuni. Textele secțiunilor se afișează de la încărcare, inclusiv în articolele lungi. [Capturi pe telefon](inspectie-local-390.jpg) · [Capturi pe desktop](inspectie-local-1440.jpg)
+Pe domeniul public au fost parcurse aceleași 12 pagini la lățimile de 390 și 1440 px. [Capturi publice pe telefon](inspectie-public-390.jpg) · [Capturi publice pe desktop](inspectie-public-1440.jpg)
+
+La citirea sitemapului, Search Console a identificat două adrese aflate în afara elementului XML principal. Corecția le include în același `urlset` cu celelalte zece. Auditul static și cel de producție folosesc acum un parser XML înainte de comparația cu lista de pagini canonice.
