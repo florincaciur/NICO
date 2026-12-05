@@ -71,4 +71,8 @@ Detectorul Impeccable a semnalat regula globală pentru Inter și umbrele colora
 
 Documentul conține exact 100 de întrebări numerotate, în 10 teme. Fiecare întrebare are o destinație și indicații de redactare. Cele 30 de destinații includ 25 de articole noi și 5 pagini existente. Pagina centrală adaugă a 26-a adresă nouă. Etapele, sursele, legăturile interne și modelul de articol sunt precizate în plan.
 
-Selecția este editorială, susținută de ghiduri de informare și de temele recurente din FAQ-urile cabinetelor. Ordinea se validează cu datele Search Console înainte de redactare.
+Selecția este editorială, susținută de ghiduri de informare și de temele recurente din FAQ-urile cabinetelor. Raportul Search Console pentru 4 septembrie–3 decembrie 2026 conține 66 de clicuri, 274 de afișări și 15 interogări vizibile. Cererea observată despre cost, Suceava, contact și pregătire susține prioritățile lotului 1.
+
+## Publicare
+
+Interfața a fost publicată în versiunea `632dff3`. Fluxul GitHub Pages și verificarea automată a domeniului au trecut. [Rezultatul publicării](https://github.com/florincaciur/NICO/actions/runs/47518711747)
