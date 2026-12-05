@@ -1,7 +1,7 @@
 import { sitemapUrlsFrom } from "./sitemap-urls.mjs";
 
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
-const deploymentMarker = "style.css?v=20261205a";
+const deploymentMarker = "style.css?v=20261205b";
 const indexablePaths = [
   "/",
   "/despre.html",
@@ -15,6 +15,12 @@ const indexablePaths = [
   "/psihoterapie-adolescenti-suceava.html",
   "/confidentialitate.html",
   "/termeni.html",
+  "/ce-este-psihoterapia.html",
+  "/cum-alegi-psihoterapeutul.html",
+  "/prima-sedinta-psihoterapie.html",
+  "/confidentialitate-psihoterapie.html",
+  "/durata-si-progres-psihoterapie.html",
+  "/intrebari-psihoterapie.html",
 ];
 const requiredAiAgents = [
   "OAI-SearchBot",

@@ -35,6 +35,9 @@ jobs:
       - name: Validate sitemap, canonicals, links and structured data
         run: node scripts/audit-site.mjs
 
+      - name: Validate the editorial plan and implemented answers
+        run: node scripts/audit-editorial.mjs
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

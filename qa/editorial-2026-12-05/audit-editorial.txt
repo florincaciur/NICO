@@ -1,0 +1,10 @@
+Editorial audit passed: 46 prompts; 100 questions; 30 destinations; 30 answers published locally.
+{
+  "contentWords": {
+    "ce-este-psihoterapia": 672,
+    "cum-alegi-psihoterapeutul": 662,
+    "prima-sedinta-psihoterapie": 676,
+    "confidentialitate-psihoterapie": 669,
+    "durata-si-progres-psihoterapie": 660
+  }
+}

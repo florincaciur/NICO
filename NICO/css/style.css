@@ -1445,3 +1445,54 @@ input, textarea { caret-color: var(--blue-600); }
 .map-placeholder { display: grid; place-content: center; justify-items: center; gap: 16px; min-height: 300px; padding: 32px 24px 88px; background: var(--blue-50); }
 .map-placeholder svg { width: 40px; height: 40px; color: var(--blue-600); }
 .map-placeholder p { margin: 0; color: var(--ink-soft); text-align: center; }
+
+/* Articles share the existing type scale and give long answers a readable measure. */
+.article-hero h1 { max-width: 24ch; font-size: clamp(36px, 4.2vw, 60px); }
+.article-hero .lead { max-width: 70ch; }
+.article-byline { margin: 20px 0 0; color: var(--ink-soft); font-size: 14px; }
+.article-layout { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 72ch); gap: 48px; align-items: start; padding-block: 40px 56px; }
+.article-toc { position: sticky; top: 110px; font-size: 15px; }
+.article-toc h2 { font: 650 16px/1.4 var(--font-body); letter-spacing: normal; margin-bottom: 12px; }
+.article-toc ul { list-style: none; padding: 0; margin: 0 0 20px; }
+.article-toc li + li { margin-top: 8px; }
+.article-toc a { display: block; color: var(--blue-600); padding-block: 6px; }
+.article-body { min-width: 0; }
+.article-body > section + section { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 32px; }
+.article-body section { scroll-margin-top: 110px; }
+.article-body h2 { font-size: clamp(27px, 2.5vw, 36px); line-height: 1.16; margin-bottom: 16px; }
+.article-body p, .article-body li { color: var(--ink-soft); }
+.article-body li + li { margin-top: 8px; }
+.article-body .source-note { margin: 12px 0 0; font-size: 14px; }
+.source-note a, .article-body a { color: var(--blue-600); }
+.article-body .source-list { font-size: 15px; }
+.article-body .related-reading h2 { font-size: 28px; }
+.answer-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+.answer-list > section { border-top: 1px solid var(--line); padding-top: 20px; scroll-margin-top: 110px; }
+.answer-list h2 { font: 650 clamp(20px, 2vw, 25px)/1.3 var(--font-body); letter-spacing: normal; margin-bottom: 12px; }
+.answer-list p { max-width: 65ch; color: var(--ink-soft); }
+.guide-layout section[id^="intrebare"] { scroll-margin-top: 110px; }
+.questions-directory { max-width: min(calc(100% - 40px), 900px); padding-block: 36px 56px; }
+.questions-directory > section { scroll-margin-top: 110px; }
+.questions-directory > section + section { margin-top: 36px; }
+.questions-directory h2 { font-size: clamp(28px, 3vw, 38px); max-width: 30ch; }
+.question-links, .article-index { list-style: none; margin: 0; padding: 0; }
+.question-links li { border-bottom: 1px solid var(--line); }
+.question-links a { display: block; padding-block: 14px; color: var(--blue-600); font-weight: 600; }
+.article-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+.article-index li { padding-block: 20px; border-top: 1px solid var(--line); }
+.article-index h3 { font-size: 21px; margin-bottom: 10px; }
+.article-index p { margin: 0; }
+@media (max-width: 1120px) {
+  .article-layout { grid-template-columns: 220px minmax(0, 1fr); gap: 28px; }
+}
+@media (max-width: 850px) {
+  .article-layout { grid-template-columns: minmax(0, 1fr); max-width: min(calc(100% - 40px), 72ch); gap: 28px; }
+  .article-toc { position: static; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+}
+@media (max-width: 680px) {
+  .article-layout { max-width: calc(100% - 28px); padding-block: 28px 36px; }
+  .article-hero h1 { font-size: clamp(32px, 8.5vw, 42px); max-width: none; }
+  .article-body > section + section { margin-top: 28px; padding-top: 28px; }
+  .answer-list, .article-index { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .questions-directory { max-width: calc(100% - 28px); padding-block: 28px 36px; }
+}
