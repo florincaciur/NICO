@@ -1,0 +1,1 @@
+Live audit passed: 18 indexable pages, redirects, sitemap, AI crawlers and LLM files validated.

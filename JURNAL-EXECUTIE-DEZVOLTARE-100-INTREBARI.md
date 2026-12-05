@@ -14,18 +14,18 @@ Planul complet are 46 de prompturi și păstrează toate cele 100 de întrebări
 | 02 | Datele de căutare și prioritățile | Executat. Două exporturi Search Console salvate local; comparația trimestrială și prioritățile sunt consemnate mai jos. |
 | 03 | Sursele și matricea factuală | Executat pentru lotul 1. S1–S3, registrul profesional și cadrul deontologic consultate; S4–S13 identificate și verificate preliminar. Lectura secțiunilor pentru loturile viitoare se reia la redactare. Legătura P06→P29 este amânată și deduplicată. |
 | 04 | Modelul de articol și verificarea lui | Executat. Model real cu cuprins, ancore, text măsurat, surse și date structurate. Modelul și toate paginile au trecut verificările la 10 lățimi. |
-| 05 | Ce este psihoterapia și când poate fi de ajutor? | Executat local. P01: întrebările 001–004, ce-este-psihoterapia.html. |
-| 06 | Cum alegi un psihoterapeut și cum verifici atestarea? | Executat local. P02: întrebările 005–007, cum-alegi-psihoterapeutul.html. |
-| 07 | Psihoterapie CBT în Suceava | Executat local. P03: întrebările 008–010 adăugate în ghidul local CBT. |
-| 08 | Prima ședință de psihoterapie — ce discutăm și cum te pregătești | Executat local. P04: întrebările 011–014, prima-sedinta-psihoterapie.html. |
-| 09 | Confidențialitatea în psihoterapie — ce clarifici cu terapeutul | Executat local. P05: întrebările 015–017, confidentialitate-psihoterapie.html; politica website-ului rămâne distinctă. |
-| 10 | Cât durează psihoterapia și cum urmărești progresul? | Executat local. P06: întrebările 018–020, durata-si-progres-psihoterapie.html. |
-| 11 | Cât costă o ședință de psihoterapie? | Executat local. P07: întrebările 021–024 adăugate în tarife.html. |
-| 12 | Programare la psihoterapie | Executat local. P08: întrebările 025–027 adăugate lângă formular, în contact.html. |
-| 13 | Psihoterapie individuală online | Executat local. P09: întrebările 028–030 în psihoterapie-online.html. |
-| 14 | Pagina centrală pentru întrebările publicate | Executat local. Pagina centrală publică numai cele 30 de întrebări cu răspuns disponibil, în primele trei teme. |
-| 15 | Indexul și navigarea lotului 1 | Executat local. Index cu cele cinci articole noi, meniu, subsol, homepage și servicii conectate. Cele trei ancore istorice sunt păstrate. |
-| 16 | Verificarea și publicarea lotului 1 | Validarea locală a trecut. Publicarea, verificarea fișierelor de producție și Search Console sunt în curs. |
+| 05 | Ce este psihoterapia și când poate fi de ajutor? | Executat și publicat. P01: întrebările 001–004, ce-este-psihoterapia.html. |
+| 06 | Cum alegi un psihoterapeut și cum verifici atestarea? | Executat și publicat. P02: întrebările 005–007, cum-alegi-psihoterapeutul.html. |
+| 07 | Psihoterapie CBT în Suceava | Executat și publicat. P03: întrebările 008–010 adăugate în ghidul local CBT. |
+| 08 | Prima ședință de psihoterapie — ce discutăm și cum te pregătești | Executat și publicat. P04: întrebările 011–014, prima-sedinta-psihoterapie.html. |
+| 09 | Confidențialitatea în psihoterapie — ce clarifici cu terapeutul | Executat și publicat. P05: întrebările 015–017, confidentialitate-psihoterapie.html; politica website-ului rămâne distinctă. |
+| 10 | Cât durează psihoterapia și cum urmărești progresul? | Executat și publicat. P06: întrebările 018–020, durata-si-progres-psihoterapie.html. |
+| 11 | Cât costă o ședință de psihoterapie? | Executat și publicat. P07: întrebările 021–024 adăugate în tarife.html. |
+| 12 | Programare la psihoterapie | Executat și publicat. P08: întrebările 025–027 adăugate lângă formular, în contact.html. |
+| 13 | Psihoterapie individuală online | Executat și publicat. P09: întrebările 028–030 în psihoterapie-online.html. |
+| 14 | Pagina centrală pentru întrebările publicate | Executat și publicat. Pagina centrală publică numai cele 30 de întrebări cu răspuns disponibil, în primele trei teme. |
+| 15 | Indexul și navigarea lotului 1 | Executat și publicat. Index cu cele cinci articole noi, meniu, subsol, homepage și servicii conectate. Cele trei ancore istorice sunt păstrate. |
+| 16 | Verificarea și publicarea lotului 1 | Publicat și verificat. Auditul Pages și comparația celor 35 de fișiere publice au trecut. Sitemap procesat: 18 adrese. Șase URL-uri inspectate: cinci cereri acceptate, cererea pentru pagina centrală amânată de cota zilnică Google. |
 | 17 | Anxietatea — când să ceri ajutor și ce poți discuta în psihoterapie | Planificat. Nu este declarat executat în această sesiune. |
 | 18 | Atacul de panică — simptome, evaluare și sprijin | Planificat. Nu este declarat executat în această sesiune. |
 | 19 | Anxietatea socială — frica de evaluare și evitarea | Planificat. Nu este declarat executat în această sesiune. |
@@ -137,7 +137,26 @@ Revizia clinică personală a cabinetului pentru cele cinci articole noi rămân
 
 ## Publicare și indexare
 
-În curs. Cele șase adrese noi sunt:
+Versiunea website-ului: **2fb8d7c178758b2f07f95f63f2acffade7b45c47**. Publicare atomică în main și master. După fetch origin, main, master, origin/main și origin/master indicau această versiune. Jurnalul și probele finale se publică ulterior ca documentație, fără schimbarea fișierelor website-ului.
+
+Fluxul [GitHub Pages 47560019820](https://github.com/florincaciur/NICO/actions/runs/47560019820) a încheiat cu success, inclusiv auditul editorial și auditul domeniului public. Verificarea separată a confirmat **35/35 fișiere publice identice cu Git**, dintre care 18 HTML. Auditul de producție a trecut pentru cele 18 canonice, redirecționări, sitemap, crawlere și fișiere LLM.
+
+Search Console a afișat „Sitemap submitted successfully”, apoi **Success, 18 discovered pages**. Inspecția individuală a celor șase adrese noi a dat rezultatele de mai jos. Descoperirea prin sitemap, cererea acceptată și indexarea efectivă sunt stări distincte.
+
+| Adresă | Starea raportată la inspecție | Cerere de indexare |
+|---|---|---|
+| ce-este-psihoterapia.html | Discovered - currently not indexed | Indexing requested, acceptată |
+| cum-alegi-psihoterapeutul.html | Discovered - currently not indexed | Indexing requested, acceptată |
+| prima-sedinta-psihoterapie.html | Discovered - currently not indexed | Indexing requested, acceptată |
+| confidentialitate-psihoterapie.html | Discovered - currently not indexed | Indexing requested, acceptată |
+| durata-si-progres-psihoterapie.html | Discovered - currently not indexed | Indexing requested, acceptată |
+| intrebari-psihoterapie.html | URL is unknown to Google | Quota Exceeded, cerere neacceptată |
+
+Indexarea efectivă a celor șase URL-uri noi nu era confirmată la această verificare. Raportul individual al paginii centrale nu reflecta încă descoperirea prin sitemap; diferența de actualizare a rapoartelor este consemnată. Cererea pentru pagina centrală se reia după resetarea cotei zilnice, începând cu 6 decembrie 2026. Sitemapul și legăturile interne oferă între timp acces pentru descoperire. Nu s-au repetat cereri acceptate și nu s-a încercat ocolirea cotei.
+
+Publicarea lotului 1 are data de referință **5 decembrie 2026**. Evaluări: **2 ianuarie 2027** la 28 de zile și **5 martie 2027** la 90 de zile. Aceste verificări rămân viitoare; nu sunt declarate realizate.
+
+Cele șase adrese noi sunt:
 - /ce-este-psihoterapia.html
 - /cum-alegi-psihoterapeutul.html
 - /prima-sedinta-psihoterapie.html
