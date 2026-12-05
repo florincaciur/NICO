@@ -1,0 +1,1682 @@
+[
+  {
+    "page": "articole.html",
+    "width": 390,
+    "height": 4837,
+    "sections": [
+      {
+        "title": "Articole și ghiduri",
+        "height": 306,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 487,
+        "padding": "28px"
+      },
+      {
+        "title": "DBT pentru adolescenți: emoții intense, crize și relații",
+        "height": 1496,
+        "padding": "32px"
+      },
+      {
+        "title": "Cum recunoști un atac de panică?",
+        "height": 863,
+        "padding": "32px"
+      },
+      {
+        "title": "La ce să te aștepți de la evaluarea psihologică?",
+        "height": 725,
+        "padding": "32px"
+      },
+      {
+        "title": null,
+        "height": 235,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container prose reveal",
+        "width": 362
+      },
+      {
+        "type": "container prose reveal",
+        "width": 362
+      },
+      {
+        "type": "container prose reveal",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "confidentialitate.html",
+    "width": 390,
+    "height": 2107,
+    "sections": [
+      {
+        "title": "Politica de confidențialitate",
+        "height": 232,
+        "padding": "28px"
+      },
+      {
+        "title": "1. Cine administrează site-ul",
+        "height": 1665,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container prose",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "contact.html",
+    "width": 390,
+    "height": 3715,
+    "sections": [
+      {
+        "title": "Programare la psihoterapie",
+        "height": 293,
+        "padding": "28px"
+      },
+      {
+        "title": "Propune o oră",
+        "height": 1696,
+        "padding": "24px 32px"
+      },
+      {
+        "title": "Cabinet în municipiul Suceava.",
+        "height": 873,
+        "padding": "32px"
+      },
+      {
+        "title": "Într-o situație de urgență",
+        "height": 223,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 362
+      },
+      {
+        "type": "container contact-grid",
+        "width": 362
+      },
+      {
+        "type": "request-panel",
+        "width": 362
+      },
+      {
+        "type": "contact-card",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container prose reveal",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "despre.html",
+    "width": 390,
+    "height": 3973,
+    "sections": [
+      {
+        "title": "Nicoleta Amihăesi, psihoterapeut în Suceava",
+        "height": 364,
+        "padding": "28px"
+      },
+      {
+        "title": "Psihoterapeut și profesor de psihopedagogie specială.",
+        "height": 1422,
+        "padding": "32px"
+      },
+      {
+        "title": "Cum se desfășoară psihoterapia?",
+        "height": 1073,
+        "padding": "32px"
+      },
+      {
+        "title": "Cum iei legătura cu mine?",
+        "height": 483,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 362
+      },
+      {
+        "type": "container about-grid",
+        "width": 362
+      },
+      {
+        "type": "container intro-grid",
+        "width": 362
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "index.html",
+    "width": 390,
+    "height": 3767,
+    "sections": [
+      {
+        "title": "Psihoterapie în Suceava și online",
+        "height": 510,
+        "padding": "24px 32px"
+      },
+      {
+        "title": "Cum începi?",
+        "height": 573,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce discutăm la prima întâlnire?",
+        "height": 363,
+        "padding": "28px"
+      },
+      {
+        "title": "Durată și tarif",
+        "height": 525,
+        "padding": "28px"
+      },
+      {
+        "title": "DBT pentru adolescenți",
+        "height": 234,
+        "padding": "28px"
+      },
+      {
+        "title": "Întrebări despre ședințe",
+        "height": 535,
+        "padding": "28px"
+      },
+      {
+        "title": "Vrei să stabilim o primă întâlnire?",
+        "height": 333,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container hero-grid",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container editorial-split",
+        "width": 362
+      },
+      {
+        "type": "container practical-grid",
+        "width": 362
+      },
+      {
+        "type": "container editorial-split",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-adolescenti-suceava.html",
+    "width": 390,
+    "height": 3026,
+    "sections": [
+      {
+        "title": "Psihoterapie pentru adolescenți în Suceava",
+        "height": 417,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 333,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container guide-layout",
+        "width": 362
+      },
+      {
+        "type": "",
+        "width": 362
+      },
+      {
+        "type": "request-panel",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-cbt-suceava.html",
+    "width": 390,
+    "height": 3095,
+    "sections": [
+      {
+        "title": "Psihoterapie CBT în Suceava",
+        "height": 393,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 365,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container guide-layout",
+        "width": 362
+      },
+      {
+        "type": "",
+        "width": 362
+      },
+      {
+        "type": "request-panel",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-online.html",
+    "width": 390,
+    "height": 3101,
+    "sections": [
+      {
+        "title": "Psihoterapie individuală online",
+        "height": 393,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 365,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container guide-layout",
+        "width": 362
+      },
+      {
+        "type": "",
+        "width": 362
+      },
+      {
+        "type": "request-panel",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "referinte.html",
+    "width": 390,
+    "height": 3844,
+    "sections": [
+      {
+        "title": "Atestare profesională și surse",
+        "height": 324,
+        "padding": "28px"
+      },
+      {
+        "title": "Registru, profiluri și colaborări",
+        "height": 2890,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "servicii.html",
+    "width": 390,
+    "height": 5861,
+    "sections": [
+      {
+        "title": "Servicii de psihoterapie în Suceava și online",
+        "height": 425,
+        "padding": "28px"
+      },
+      {
+        "title": "Psihoterapie individuală CBT",
+        "height": 1874,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 487,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce este terapia dialectic-comportamentală?",
+        "height": 1353,
+        "padding": "32px"
+      },
+      {
+        "title": "Online sau fizic, în Suceava.",
+        "height": 483,
+        "padding": "32px"
+      },
+      {
+        "title": "Nu știi exact ce serviciu se potrivește?",
+        "height": 516,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container service-list",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "prose reveal",
+        "width": 334
+      },
+      {
+        "type": "prose reveal",
+        "width": 334
+      },
+      {
+        "type": "container intro-grid",
+        "width": 362
+      },
+      {
+        "type": "prose reveal",
+        "width": 334
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "tarife.html",
+    "width": 390,
+    "height": 4336,
+    "sections": [
+      {
+        "title": "Cât costă o ședință?",
+        "height": 408,
+        "padding": "28px"
+      },
+      {
+        "title": "Tarife pe servicii",
+        "height": 1315,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 487,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce discutăm în timpul ședinței?",
+        "height": 902,
+        "padding": "32px"
+      },
+      {
+        "title": "Programări, anulări și reprogramări",
+        "height": 500,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "termeni.html",
+    "width": 390,
+    "height": 2199,
+    "sections": [
+      {
+        "title": "Termeni și condiții",
+        "height": 191,
+        "padding": "28px"
+      },
+      {
+        "title": "1. Rolul website-ului",
+        "height": 1797,
+        "padding": "32px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 362
+      },
+      {
+        "type": "container prose",
+        "width": 362
+      }
+    ]
+  },
+  {
+    "page": "articole.html",
+    "width": 768,
+    "height": 3803,
+    "sections": [
+      {
+        "title": "Articole și ghiduri",
+        "height": 215,
+        "padding": "30.72px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 380,
+        "padding": "28px"
+      },
+      {
+        "title": "DBT pentru adolescenți: emoții intense, crize și relații",
+        "height": 1112,
+        "padding": "36px"
+      },
+      {
+        "title": "Cum recunoști un atac de panică?",
+        "height": 590,
+        "padding": "36px"
+      },
+      {
+        "title": "La ce să te aștepți de la evaluarea psihologică?",
+        "height": 532,
+        "padding": "36px"
+      },
+      {
+        "title": null,
+        "height": 219,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "confidentialitate.html",
+    "width": 768,
+    "height": 1701,
+    "sections": [
+      {
+        "title": "Politica de confidențialitate",
+        "height": 222,
+        "padding": "30.72px"
+      },
+      {
+        "title": "1. Cine administrează site-ul",
+        "height": 1281,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container prose",
+        "width": 660
+      }
+    ]
+  },
+  {
+    "page": "contact.html",
+    "width": 768,
+    "height": 3435,
+    "sections": [
+      {
+        "title": "Programare la psihoterapie",
+        "height": 269,
+        "padding": "48px 32px"
+      },
+      {
+        "title": "Propune o oră",
+        "height": 1458,
+        "padding": "32px 36px"
+      },
+      {
+        "title": "Cabinet în municipiul Suceava.",
+        "height": 839,
+        "padding": "36px"
+      },
+      {
+        "title": "Într-o situație de urgență",
+        "height": 209,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 728
+      },
+      {
+        "type": "container contact-grid",
+        "width": 728
+      },
+      {
+        "type": "request-panel",
+        "width": 728
+      },
+      {
+        "type": "contact-card",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      }
+    ]
+  },
+  {
+    "page": "despre.html",
+    "width": 768,
+    "height": 2927,
+    "sections": [
+      {
+        "title": "Nicoleta Amihăesi, psihoterapeut în Suceava",
+        "height": 257,
+        "padding": "32px"
+      },
+      {
+        "title": "Psihoterapeut și profesor de psihopedagogie specială.",
+        "height": 1038,
+        "padding": "36px"
+      },
+      {
+        "title": "Cum se desfășoară psihoterapia?",
+        "height": 646,
+        "padding": "36px"
+      },
+      {
+        "title": "Cum iei legătura cu mine?",
+        "height": 326,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 728
+      },
+      {
+        "type": "container about-grid",
+        "width": 728
+      },
+      {
+        "type": "container intro-grid",
+        "width": 728
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "index.html",
+    "width": 768,
+    "height": 3167,
+    "sections": [
+      {
+        "title": "Psihoterapie în Suceava și online",
+        "height": 495,
+        "padding": "24px 32px"
+      },
+      {
+        "title": "Cum începi?",
+        "height": 449,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce discutăm la prima întâlnire?",
+        "height": 290,
+        "padding": "28px"
+      },
+      {
+        "title": "Durată și tarif",
+        "height": 294,
+        "padding": "28px"
+      },
+      {
+        "title": "DBT pentru adolescenți",
+        "height": 189,
+        "padding": "28px"
+      },
+      {
+        "title": "Întrebări despre ședințe",
+        "height": 467,
+        "padding": "28px"
+      },
+      {
+        "title": "Vrei să stabilim o primă întâlnire?",
+        "height": 276,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container hero-grid",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container editorial-split",
+        "width": 728
+      },
+      {
+        "type": "container practical-grid",
+        "width": 728
+      },
+      {
+        "type": "container editorial-split",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-adolescenti-suceava.html",
+    "width": 768,
+    "height": 2506,
+    "sections": [
+      {
+        "title": "Psihoterapie pentru adolescenți în Suceava",
+        "height": 323,
+        "padding": "32px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 219,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container guide-layout",
+        "width": 728
+      },
+      {
+        "type": "",
+        "width": 728
+      },
+      {
+        "type": "request-panel",
+        "width": 660
+      },
+      {
+        "type": "container",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-cbt-suceava.html",
+    "width": 768,
+    "height": 2595,
+    "sections": [
+      {
+        "title": "Psihoterapie CBT în Suceava",
+        "height": 323,
+        "padding": "32px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 251,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container guide-layout",
+        "width": 728
+      },
+      {
+        "type": "",
+        "width": 728
+      },
+      {
+        "type": "request-panel",
+        "width": 660
+      },
+      {
+        "type": "container",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-online.html",
+    "width": 768,
+    "height": 2537,
+    "sections": [
+      {
+        "title": "Psihoterapie individuală online",
+        "height": 323,
+        "padding": "32px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 251,
+        "padding": "28px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container guide-layout",
+        "width": 728
+      },
+      {
+        "type": "",
+        "width": 728
+      },
+      {
+        "type": "request-panel",
+        "width": 660
+      },
+      {
+        "type": "container",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "referinte.html",
+    "width": 768,
+    "height": 2902,
+    "sections": [
+      {
+        "title": "Atestare profesională și surse",
+        "height": 257,
+        "padding": "32px"
+      },
+      {
+        "title": "Registru, profiluri și colaborări",
+        "height": 1985,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "servicii.html",
+    "width": 768,
+    "height": 4739,
+    "sections": [
+      {
+        "title": "Servicii de psihoterapie în Suceava și online",
+        "height": 361,
+        "padding": "30.72px"
+      },
+      {
+        "title": "Psihoterapie individuală CBT",
+        "height": 1543,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 380,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce este terapia dialectic-comportamentală?",
+        "height": 925,
+        "padding": "36px"
+      },
+      {
+        "title": "Online sau fizic, în Suceava.",
+        "height": 416,
+        "padding": "36px"
+      },
+      {
+        "title": "Nu știi exact ce serviciu se potrivește?",
+        "height": 359,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container service-list",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "prose reveal",
+        "width": 660
+      },
+      {
+        "type": "prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container intro-grid",
+        "width": 728
+      },
+      {
+        "type": "prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "tarife.html",
+    "width": 768,
+    "height": 3590,
+    "sections": [
+      {
+        "title": "Cât costă o ședință?",
+        "height": 390,
+        "padding": "30.72px"
+      },
+      {
+        "title": "Tarife pe servicii",
+        "height": 1066,
+        "padding": "28px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 380,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce discutăm în timpul ședinței?",
+        "height": 647,
+        "padding": "36px"
+      },
+      {
+        "title": "Programări, anulări și reprogramări",
+        "height": 352,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 728
+      }
+    ]
+  },
+  {
+    "page": "termeni.html",
+    "width": 768,
+    "height": 1827,
+    "sections": [
+      {
+        "title": "Termeni și condiții",
+        "height": 222,
+        "padding": "30.72px"
+      },
+      {
+        "title": "1. Rolul website-ului",
+        "height": 1407,
+        "padding": "36px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 728
+      },
+      {
+        "type": "container prose",
+        "width": 660
+      }
+    ]
+  },
+  {
+    "page": "articole.html",
+    "width": 1440,
+    "height": 3857,
+    "sections": [
+      {
+        "title": "Articole și ghiduri",
+        "height": 282,
+        "padding": "48px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 334,
+        "padding": "48px"
+      },
+      {
+        "title": "DBT pentru adolescenți: emoții intense, crize și relații",
+        "height": 1212,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Cum recunoști un atac de panică?",
+        "height": 649,
+        "padding": "60.48px"
+      },
+      {
+        "title": "La ce să te aștepți de la evaluarea psihologică?",
+        "height": 633,
+        "padding": "60.48px"
+      },
+      {
+        "title": null,
+        "height": 268,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      },
+      {
+        "type": "container",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "confidentialitate.html",
+    "width": 1440,
+    "height": 1889,
+    "sections": [
+      {
+        "title": "Politica de confidențialitate",
+        "height": 296,
+        "padding": "48px"
+      },
+      {
+        "title": "1. Cine administrează site-ul",
+        "height": 1395,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container prose",
+        "width": 660
+      }
+    ]
+  },
+  {
+    "page": "contact.html",
+    "width": 1440,
+    "height": 2529,
+    "sections": [
+      {
+        "title": "Programare la psihoterapie",
+        "height": 311,
+        "padding": "48px 32px"
+      },
+      {
+        "title": "Propune o oră",
+        "height": 816,
+        "padding": "32px 60.48px"
+      },
+      {
+        "title": "Cabinet în municipiul Suceava.",
+        "height": 653,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Într-o situație de urgență",
+        "height": 269,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 1180
+      },
+      {
+        "type": "container contact-grid",
+        "width": 1180
+      },
+      {
+        "type": "request-panel",
+        "width": 696
+      },
+      {
+        "type": "contact-card",
+        "width": 428
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container prose reveal",
+        "width": 660
+      }
+    ]
+  },
+  {
+    "page": "despre.html",
+    "width": 1440,
+    "height": 2807,
+    "sections": [
+      {
+        "title": "Nicoleta Amihăesi, psihoterapeut în Suceava",
+        "height": 443,
+        "padding": "56px"
+      },
+      {
+        "title": "Psihoterapeut și profesor de psihopedagogie specială.",
+        "height": 932,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Cum se desfășoară psihoterapia?",
+        "height": 528,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Cum iei legătura cu mine?",
+        "height": 424,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 1180
+      },
+      {
+        "type": "container about-grid",
+        "width": 1180
+      },
+      {
+        "type": "container intro-grid",
+        "width": 1180
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "index.html",
+    "width": 1440,
+    "height": 3056,
+    "sections": [
+      {
+        "title": "Psihoterapie în Suceava și online",
+        "height": 582,
+        "padding": "44px"
+      },
+      {
+        "title": "Cum începi?",
+        "height": 458,
+        "padding": "28px"
+      },
+      {
+        "title": "Ce discutăm la prima întâlnire?",
+        "height": 272,
+        "padding": "48px"
+      },
+      {
+        "title": "Durată și tarif",
+        "height": 329,
+        "padding": "48px"
+      },
+      {
+        "title": "DBT pentru adolescenți",
+        "height": 200,
+        "padding": "48px"
+      },
+      {
+        "title": "Întrebări despre ședințe",
+        "height": 478,
+        "padding": "48px"
+      },
+      {
+        "title": "Vrei să stabilim o primă întâlnire?",
+        "height": 258,
+        "padding": "48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container hero-grid",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container editorial-split",
+        "width": 1180
+      },
+      {
+        "type": "container practical-grid",
+        "width": 1180
+      },
+      {
+        "type": "container editorial-split",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-adolescenti-suceava.html",
+    "width": 1440,
+    "height": 2367,
+    "sections": [
+      {
+        "title": "Psihoterapie pentru adolescenți în Suceava",
+        "height": 513,
+        "padding": "56px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 302,
+        "padding": "48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container guide-layout",
+        "width": 1180
+      },
+      {
+        "type": "",
+        "width": 660
+      },
+      {
+        "type": "request-panel",
+        "width": 320
+      },
+      {
+        "type": "container",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-cbt-suceava.html",
+    "width": 1440,
+    "height": 2313,
+    "sections": [
+      {
+        "title": "Psihoterapie CBT în Suceava",
+        "height": 450,
+        "padding": "56px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 302,
+        "padding": "48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container guide-layout",
+        "width": 1180
+      },
+      {
+        "type": "",
+        "width": 660
+      },
+      {
+        "type": "request-panel",
+        "width": 320
+      },
+      {
+        "type": "container",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "psihoterapie-online.html",
+    "width": 1440,
+    "height": 2305,
+    "sections": [
+      {
+        "title": "Psihoterapie individuală online",
+        "height": 450,
+        "padding": "56px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 302,
+        "padding": "48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container guide-layout",
+        "width": 1180
+      },
+      {
+        "type": "",
+        "width": 660
+      },
+      {
+        "type": "request-panel",
+        "width": 320
+      },
+      {
+        "type": "container",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "referinte.html",
+    "width": 1440,
+    "height": 2238,
+    "sections": [
+      {
+        "title": "Atestare profesională și surse",
+        "height": 381,
+        "padding": "56px"
+      },
+      {
+        "title": "Registru, profiluri și colaborări",
+        "height": 1377,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container reveal",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "servicii.html",
+    "width": 1440,
+    "height": 4476,
+    "sections": [
+      {
+        "title": "Servicii de psihoterapie în Suceava și online",
+        "height": 515,
+        "padding": "48px"
+      },
+      {
+        "title": "Psihoterapie individuală CBT",
+        "height": 1491,
+        "padding": "48px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 334,
+        "padding": "48px"
+      },
+      {
+        "title": "Ce este terapia dialectic-comportamentală?",
+        "height": 820,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Online sau fizic, în Suceava.",
+        "height": 374,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Nu știi exact ce serviciu se potrivește?",
+        "height": 461,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container service-list",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "prose reveal",
+        "width": 410
+      },
+      {
+        "type": "prose reveal",
+        "width": 634
+      },
+      {
+        "type": "container intro-grid",
+        "width": 1180
+      },
+      {
+        "type": "prose reveal",
+        "width": 634
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "tarife.html",
+    "width": 1440,
+    "height": 3037,
+    "sections": [
+      {
+        "title": "Cât costă o ședință?",
+        "height": 475,
+        "padding": "48px"
+      },
+      {
+        "title": "Tarife pe servicii",
+        "height": 887,
+        "padding": "48px"
+      },
+      {
+        "title": "Înainte de prima ședință",
+        "height": 334,
+        "padding": "48px"
+      },
+      {
+        "title": "Ce discutăm în timpul ședinței?",
+        "height": 446,
+        "padding": "60.48px"
+      },
+      {
+        "title": "Programări, anulări și reprogramări",
+        "height": 416,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container contact-panel reveal",
+        "width": 1180
+      }
+    ]
+  },
+  {
+    "page": "termeni.html",
+    "width": 1440,
+    "height": 2037,
+    "sections": [
+      {
+        "title": "Termeni și condiții",
+        "height": 296,
+        "padding": "48px"
+      },
+      {
+        "title": "1. Rolul website-ului",
+        "height": 1543,
+        "padding": "60.48px"
+      }
+    ],
+    "widths": [
+      {
+        "type": "container",
+        "width": 1180
+      },
+      {
+        "type": "container prose",
+        "width": 660
+      }
+    ]
+  }
+]

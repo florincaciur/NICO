@@ -21,13 +21,32 @@ with sync_playwright() as pw:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.fulfill(body="intercepted"))
-    widths = [320, 360, 390, 681, 768, 1024, 1440]
+    widths = [320, 360, 390, 681, 768, 960, 1024, 1121, 1440, 1920]
     for width in widths:
         page.set_viewport_size({"width":width,"height":850})
         for path in sorted(Path("NICO").glob("*.html")):
             page.goto(base+path.name)
             delta=page.evaluate("document.documentElement.scrollWidth-innerWidth")
             if delta>1: errors.append((path.name,width,delta))
+            clipped_text = page.evaluate("""() => {
+                const clipped = [];
+                const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+                while (walker.nextNode()) {
+                    const node = walker.currentNode;
+                    const parent = node.parentElement;
+                    if (!node.textContent.trim() || !parent.closest('main,footer') ||
+                        parent.closest('svg,script,style,select,template,noscript,[hidden]') ||
+                        (parent.closest('details:not([open])') && !parent.closest('summary'))) continue;
+                    const range = document.createRange();
+                    range.selectNodeContents(node);
+                    if ([...range.getClientRects()].some(r =>
+                        r.width > 0 && (r.left < -1 || r.right > innerWidth + 1))) {
+                        clipped.push(node.textContent.trim().slice(0, 70));
+                    }
+                }
+                return clipped;
+            }""")
+            assert not clipped_text, (path.name, width, clipped_text)
             if path.stem in ("despre", "confidentialitate"):
                 elements = page.locator(".process-steps article" if path.stem == "despre" else "h1")
                 assert elements.count() == (4 if path.stem == "despre" else 1)
@@ -66,6 +85,11 @@ with sync_playwright() as pw:
     page.set_viewport_size({"width": 1120, "height": 850})
     expect(page.locator(".main-nav")).not_to_be_visible()
     page.set_viewport_size({"width": 390, "height": 844})
+    page.goto(base + "contact.html")
+    assert page.locator("[data-map-preview] iframe").count() == 0
+    page.locator("[data-map-load]").click()
+    expect(page.locator("[data-map-preview] iframe")).to_have_attribute(
+        "src", "https://www.google.com/maps?q=47.680067%2C26.299387&z=17&output=embed")
     for guide, value in [("online", "online"), ("cbt-suceava", "la cabinet în Suceava")]:
         page.goto(base + "psihoterapie-" + guide + ".html")
         links = page.locator('main a[href*="#programare"]')

@@ -1,7 +1,7 @@
 import { sitemapUrlsFrom } from "./sitemap-urls.mjs";
 
 const origin = "https://psihoterapeutnicoletaamihaesi.ro";
-const deploymentMarker = "style.css?v=20261204e";
+const deploymentMarker = "style.css?v=20261205a";
 const indexablePaths = [
   "/",
   "/despre.html",
